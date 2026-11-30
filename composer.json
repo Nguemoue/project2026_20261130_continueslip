@@ -1,0 +1,12 @@
+{
+    "name": "nguemoue/continueslip",
+    "description": "Le continue dans un switch est un break. Le compte banni reçoit quand même le mail. Il faut continue 2. CLI PHP, zéro dépendance.",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1"
+    },
+    "bin": [
+        "continueslip.php"
+    ]
+}
